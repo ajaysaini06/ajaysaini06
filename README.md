@@ -1,6 +1,6 @@
-<h1 align="center">Hi, I'm Ajay Saini 👋</h1>
-
-<h3 align="center">📊 Data Science Student @ IIT Madras &nbsp;|&nbsp; 💻 BCA Student &nbsp;|&nbsp; 🐍 Python Developer</h3>
+<p align="center">
+  <img src="banner.svg" alt="Ajay Saini - Data Science Student at IIT Madras" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/BS%20Data%20Science-IIT%20Madras-1f4e8c?style=for-the-badge" />
@@ -19,6 +19,10 @@ I love turning data into insight and building things that work end to end, from 
 ---
 
 ## 🛠️ Technical Skills
+
+<p align="center">
+  <img src="skills.svg" alt="Technical skills: Python, pandas, matplotlib, MySQL, HTML/CSS, full-stack, DSA, machine learning" width="100%" />
+</p>
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)

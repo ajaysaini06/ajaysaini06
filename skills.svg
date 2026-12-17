@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080" role="img" aria-label="Technical skills: Python, pandas, matplotlib, MySQL, HTML/CSS, full-stack web, DSA, machine learning">
+<title>Ajay Saini - Technical Skills</title>
+<defs>
+<radialGradient id="bg" cx="50%" cy="45%" r="80%"><stop offset="0" stop-color="#0b3f20"/><stop offset="0.55" stop-color="#03150a"/><stop offset="1" stop-color="#020a05"/></radialGradient>
+<linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#39ff7a" stop-opacity="0"/><stop offset="0.5" stop-color="#39ff7a"/><stop offset="1" stop-color="#39ff7a" stop-opacity="0"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#082614"/><stop offset="1" stop-color="#04160b"/></linearGradient>
+<pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse"><path d="M60 0H0V60" fill="none" stroke="#39ff7a" stroke-opacity="0.05" stroke-width="2"/></pattern>
+<filter id="glow" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<filter id="glowsm" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<style>
+.t{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+.m{font-family:'SFMono-Regular',Consolas,'Courier New',monospace}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+.blink{animation:blink 1s steps(1) infinite}
+.flow{stroke-dasharray:18 22;animation:flow 1.6s linear infinite}
+.scan{animation:scan 9s linear infinite}
+@keyframes pulse{0%,100%{opacity:.3}50%{opacity:1}}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes flow{to{stroke-dashoffset:-40}}
+@keyframes scan{0%{transform:translateY(0)}100%{transform:translateY(1080)}}
+@media (prefers-reduced-motion: reduce){.pulse,.blink,.flow,.scan{animation:none}}
+</style>
+<rect width="1920" height="1080" rx="40" fill="url(#bg)"/>
+<rect width="1920" height="1080" rx="40" fill="url(#grid)"/>
+<g fill="#39ff7a">
+<circle cx="1711" cy="934" r="3.2" opacity="0.28"><animate attributeName="cy" values="934;874;934" dur="8.8s" begin="-2.9s" repeatCount="indefinite"/></circle>
+<circle cx="1221" cy="373" r="3.4" opacity="0.33"><animate attributeName="cy" values="373;313;373" dur="7.8s" begin="-10.9s" repeatCount="indefinite"/></circle>
+<circle cx="744" cy="959" r="4.1" opacity="0.38"><animate attributeName="cy" values="959;899;959" dur="12.4s" begin="-5.0s" repeatCount="indefinite"/></circle>
+<circle cx="1899" cy="939" r="4.3" opacity="0.36"><animate attributeName="cy" values="939;879;939" dur="10.1s" begin="-0.2s" repeatCount="indefinite"/></circle>
+<circle cx="921" cy="835" r="3.1" opacity="0.2"><animate attributeName="cy" values="835;775;835" dur="11.8s" begin="-2.1s" repeatCount="indefinite"/></circle>
+<circle cx="989" cy="673" r="5.0" opacity="0.37"><animate attributeName="cy" values="673;613;673" dur="9.0s" begin="-6.2s" repeatCount="indefinite"/></circle>
+<circle cx="1157" cy="534" r="5.2" opacity="0.23"><animate attributeName="cy" values="534;474;534" dur="10.4s" begin="-3.0s" repeatCount="indefinite"/></circle>
+<circle cx="587" cy="83" r="5.2" opacity="0.35"><animate attributeName="cy" values="83;23;83" dur="10.4s" begin="-9.1s" repeatCount="indefinite"/></circle>
+<circle cx="1888" cy="104" r="4.1" opacity="0.38"><animate attributeName="cy" values="104;44;104" dur="10.0s" begin="-6.1s" repeatCount="indefinite"/></circle>
+<circle cx="1438" cy="323" r="4.1" opacity="0.36"><animate attributeName="cy" values="323;263;323" dur="9.9s" begin="-11.3s" repeatCount="indefinite"/></circle>
+<circle cx="1451" cy="575" r="5.6" opacity="0.48"><animate attributeName="cy" values="575;515;575" dur="8.6s" begin="-6.7s" repeatCount="indefinite"/></circle>
+<circle cx="434" cy="900" r="4.1" opacity="0.32"><animate attributeName="cy" values="900;840;900" dur="9.4s" begin="-3.8s" repeatCount="indefinite"/></circle>
+<circle cx="1394" cy="286" r="4.0" opacity="0.26"><animate attributeName="cy" values="286;226;286" dur="8.8s" begin="-1.5s" repeatCount="indefinite"/></circle>
+<circle cx="1611" cy="198" r="5.8" opacity="0.39"><animate attributeName="cy" values="198;138;198" dur="9.2s" begin="-3.0s" repeatCount="indefinite"/></circle>
+<circle cx="301" cy="1030" r="4.1" opacity="0.42"><animate attributeName="cy" values="1030;970;1030" dur="7.6s" begin="-10.6s" repeatCount="indefinite"/></circle>
+<circle cx="353" cy="1053" r="4.8" opacity="0.27"><animate attributeName="cy" values="1053;993;1053" dur="11.2s" begin="-11.9s" repeatCount="indefinite"/></circle>
+<circle cx="847" cy="387" r="4.0" opacity="0.31"><animate attributeName="cy" values="387;327;387" dur="7.6s" begin="-4.4s" repeatCount="indefinite"/></circle>
+<circle cx="712" cy="607" r="4.1" opacity="0.41"><animate attributeName="cy" values="607;547;607" dur="9.3s" begin="-6.2s" repeatCount="indefinite"/></circle>
+<circle cx="625" cy="564" r="5.9" opacity="0.23"><animate attributeName="cy" values="564;504;564" dur="12.5s" begin="-2.7s" repeatCount="indefinite"/></circle>
+<circle cx="1814" cy="147" r="2.8" opacity="0.28"><animate attributeName="cy" values="147;87;147" dur="12.4s" begin="-2.2s" repeatCount="indefinite"/></circle>
+<circle cx="1567" cy="172" r="5.4" opacity="0.45"><animate attributeName="cy" values="172;112;172" dur="11.1s" begin="-11.4s" repeatCount="indefinite"/></circle>
+<circle cx="851" cy="192" r="4.4" opacity="0.35"><animate attributeName="cy" values="192;132;192" dur="10.0s" begin="-3.9s" repeatCount="indefinite"/></circle>
+<circle cx="591" cy="98" r="5.3" opacity="0.26"><animate attributeName="cy" values="98;38;98" dur="12.4s" begin="-3.2s" repeatCount="indefinite"/></circle>
+<circle cx="54" cy="689" r="2.8" opacity="0.28"><animate attributeName="cy" values="689;629;689" dur="10.6s" begin="-2.7s" repeatCount="indefinite"/></circle>
+<circle cx="561" cy="923" r="2.9" opacity="0.2"><animate attributeName="cy" values="923;863;923" dur="13.0s" begin="-5.0s" repeatCount="indefinite"/></circle>
+<circle cx="1894" cy="314" r="4.7" opacity="0.21"><animate attributeName="cy" values="314;254;314" dur="11.3s" begin="-11.3s" repeatCount="indefinite"/></circle>
+<circle cx="350" cy="308" r="2.7" opacity="0.26"><animate attributeName="cy" values="308;248;308" dur="8.9s" begin="-3.7s" repeatCount="indefinite"/></circle>
+<circle cx="1575" cy="250" r="3.5" opacity="0.35"><animate attributeName="cy" values="250;190;250" dur="8.1s" begin="-4.2s" repeatCount="indefinite"/></circle>
+<circle cx="57" cy="1058" r="3.4" opacity="0.2"><animate attributeName="cy" values="1058;998;1058" dur="11.4s" begin="-6.6s" repeatCount="indefinite"/></circle>
+<circle cx="408" cy="566" r="4.2" opacity="0.48"><animate attributeName="cy" values="566;506;566" dur="7.6s" begin="-9.8s" repeatCount="indefinite"/></circle>
+<circle cx="905" cy="712" r="4.2" opacity="0.45"><animate attributeName="cy" values="712;652;712" dur="9.4s" begin="-6.1s" repeatCount="indefinite"/></circle>
+<circle cx="1428" cy="260" r="5.9" opacity="0.3"><animate attributeName="cy" values="260;200;260" dur="12.0s" begin="-8.5s" repeatCount="indefinite"/></circle>
+<circle cx="1322" cy="183" r="3.9" opacity="0.3"><animate attributeName="cy" values="183;123;183" dur="7.3s" begin="-1.6s" repeatCount="indefinite"/></circle>
+<circle cx="164" cy="680" r="5.1" opacity="0.28"><animate attributeName="cy" values="680;620;680" dur="8.0s" begin="-1.0s" repeatCount="indefinite"/></circle>
+<circle cx="1742" cy="430" r="5.5" opacity="0.4"><animate attributeName="cy" values="430;370;430" dur="8.7s" begin="-2.9s" repeatCount="indefinite"/></circle>
+<circle cx="620" cy="86" r="4.1" opacity="0.25"><animate attributeName="cy" values="86;26;86" dur="9.7s" begin="-3.2s" repeatCount="indefinite"/></circle>
+<circle cx="693" cy="1035" r="5.9" opacity="0.3"><animate attributeName="cy" values="1035;975;1035" dur="7.2s" begin="-10.6s" repeatCount="indefinite"/></circle>
+<circle cx="466" cy="405" r="3.1" opacity="0.3"><animate attributeName="cy" values="405;345;405" dur="7.5s" begin="-3.3s" repeatCount="indefinite"/></circle>
+</g>
+<clipPath id="fr"><rect x="14" y="14" width="1892" height="1052" rx="36"/></clipPath>
+<g clip-path="url(#fr)"><rect class="scan" x="0" y="-100" width="1920" height="100" fill="#39ff7a" opacity="0.035"/></g>
+<rect x="14" y="14" width="1892" height="1052" rx="36" fill="none" stroke="#1c7a40" stroke-opacity="0.7" stroke-width="3"/>
+<g stroke="#39ff7a" stroke-width="6" fill="none" filter="url(#glowsm)">
+<path d="M14 90V54a40 40 0 0 1 40-40h36"/><path d="M1830 14h36a40 40 0 0 1 40 40v36"/>
+<path d="M14 990v36a40 40 0 0 0 40 40h36"/><path d="M1830 1066h36a40 40 0 0 0 40-40v-36"/></g>
+
+<text class="t" x="960.0" y="136" text-anchor="middle" font-size="104" font-weight="800" letter-spacing="14" fill="#eafff2" filter="url(#glow)">TECHNICAL SKILLS</text>
+<text class="m" x="960.0" y="196" text-anchor="middle" font-size="30" letter-spacing="7" fill="#6dbb8b">PYTHON  /  SQL  /  DATA ANALYSIS  /  WEB  /  MACHINE LEARNING</text>
+<rect x="480.0" y="218" width="960" height="4" fill="url(#rule)"/>
+
+<circle cx="960.0" cy="640" r="380" fill="#39ff7a" opacity="0.05"/>
+<circle cx="960.0" cy="640" r="400" fill="none" stroke="#39ff7a" stroke-opacity="0.35" stroke-width="4" stroke-dasharray="10 34"><animateTransform attributeName="transform" type="rotate" from="0 960.0 640" to="360 960.0 640" dur="70s" repeatCount="indefinite"/></circle>
+<circle cx="960.0" cy="640" r="350" fill="none" stroke="#39ff7a" stroke-opacity="0.25" stroke-width="4" stroke-dasharray="120 70"><animateTransform attributeName="transform" type="rotate" from="360 960.0 640" to="0 960.0 640" dur="110s" repeatCount="indefinite"/></circle>
+<text class="m" x="960.0" y="350" text-anchor="middle" font-size="26" letter-spacing="7" fill="#6dbb8b">DATA PIPELINE</text>
+<line class="flow" x1="960.0" y1="452" x2="960.0" y2="498" stroke="#39ff7a" stroke-width="5" stroke-linecap="round"/><line class="flow" x1="960.0" y1="562" x2="960.0" y2="608" stroke="#39ff7a" stroke-width="5" stroke-linecap="round"/><line class="flow" x1="960.0" y1="672" x2="960.0" y2="718" stroke="#39ff7a" stroke-width="5" stroke-linecap="round"/><line class="flow" x1="960.0" y1="782" x2="960.0" y2="828" stroke="#39ff7a" stroke-width="5" stroke-linecap="round"/>
+<circle cx="960.0" cy="420" r="30" fill="#041a0d" stroke="#39ff7a" stroke-width="4" filter="url(#glowsm)"/><circle class="pulse" style="animation-delay:0.00s" cx="960.0" cy="420" r="12" fill="#39ff7a"/><text class="m" x="1022.0" y="431" font-size="30" letter-spacing="5" fill="#eafff2">COLLECT</text><circle cx="960.0" cy="530" r="30" fill="#041a0d" stroke="#39ff7a" stroke-width="4" filter="url(#glowsm)"/><circle class="pulse" style="animation-delay:0.35s" cx="960.0" cy="530" r="12" fill="#39ff7a"/><text class="m" x="1022.0" y="541" font-size="30" letter-spacing="5" fill="#eafff2">CLEAN</text><circle cx="960.0" cy="640" r="30" fill="#041a0d" stroke="#39ff7a" stroke-width="4" filter="url(#glowsm)"/><circle class="pulse" style="animation-delay:0.70s" cx="960.0" cy="640" r="12" fill="#39ff7a"/><text class="m" x="1022.0" y="651" font-size="30" letter-spacing="5" fill="#eafff2">ANALYSE</text><circle cx="960.0" cy="750" r="30" fill="#041a0d" stroke="#39ff7a" stroke-width="4" filter="url(#glowsm)"/><circle class="pulse" style="animation-delay:1.05s" cx="960.0" cy="750" r="12" fill="#39ff7a"/><text class="m" x="1022.0" y="761" font-size="30" letter-spacing="5" fill="#eafff2">VISUALISE</text><circle cx="960.0" cy="860" r="30" fill="#041a0d" stroke="#39ff7a" stroke-width="4" filter="url(#glowsm)"/><circle class="pulse" style="animation-delay:1.40s" cx="960.0" cy="860" r="12" fill="#39ff7a"/><text class="m" x="1022.0" y="871" font-size="30" letter-spacing="5" fill="#eafff2">MODEL</text>
+
+<g>
+<rect x="70" y="250" width="520" height="380" rx="22" fill="url(#card)" stroke="#39ff7a" stroke-opacity="0.5" stroke-width="3"/>
+<rect x="70" y="250" width="520" height="6" rx="3" fill="#39ff7a" opacity="0.8"/>
+<text class="m" x="100" y="302" font-size="22" letter-spacing="5" fill="#6dbb8b">DATA LAYER</text>
+<text class="t" x="100" y="352" font-size="42" font-weight="700" letter-spacing="2" fill="#eafff2" filter="url(#glowsm)">PYTHON &amp; ANALYSIS</text>
+<circle cx="114" cy="408" r="8" fill="#39ff7a" class="pulse" style="animation-delay:0.0s"/><text class="t" x="138" y="420" font-size="35" fill="#d9ffe8">Python programming</text><circle cx="114" cy="468" r="8" fill="#39ff7a" class="pulse" style="animation-delay:0.3s"/><text class="t" x="138" y="480" font-size="35" fill="#d9ffe8">pandas data handling</text><circle cx="114" cy="528" r="8" fill="#39ff7a" class="pulse" style="animation-delay:0.6s"/><text class="t" x="138" y="540" font-size="35" fill="#d9ffe8">matplotlib visualisation</text>
+</g><g>
+<rect x="70" y="660" width="520" height="360" rx="22" fill="url(#card)" stroke="#39ff7a" stroke-opacity="0.5" stroke-width="3"/>
+<rect x="70" y="660" width="520" height="6" rx="3" fill="#39ff7a" opacity="0.8"/>
+<text class="m" x="100" y="712" font-size="22" letter-spacing="5" fill="#6dbb8b">STORAGE LAYER</text>
+<text class="t" x="100" y="762" font-size="42" font-weight="700" letter-spacing="2" fill="#eafff2" filter="url(#glowsm)">DATABASES</text>
+<circle cx="114" cy="818" r="8" fill="#39ff7a" class="pulse" style="animation-delay:0.4s"/><text class="t" x="138" y="830" font-size="35" fill="#d9ffe8">MySQL</text><circle cx="114" cy="878" r="8" fill="#39ff7a" class="pulse" style="animation-delay:0.7s"/><text class="t" x="138" y="890" font-size="35" fill="#d9ffe8">Database management</text><circle cx="114" cy="938" r="8" fill="#39ff7a" class="pulse" style="animation-delay:1.0s"/><text class="t" x="138" y="950" font-size="35" fill="#d9ffe8">Python + MySQL apps</text>
+</g><g>
+<rect x="1330" y="250" width="520" height="380" rx="22" fill="url(#card)" stroke="#39ff7a" stroke-opacity="0.5" stroke-width="3"/>
+<rect x="1330" y="250" width="520" height="6" rx="3" fill="#39ff7a" opacity="0.8"/>
+<text class="m" x="1360" y="302" font-size="22" letter-spacing="5" fill="#6dbb8b">BUILD LAYER</text>
+<text class="t" x="1360" y="352" font-size="42" font-weight="700" letter-spacing="2" fill="#eafff2" filter="url(#glowsm)">FULL-STACK WEB</text>
+<circle cx="1374" cy="408" r="8" fill="#39ff7a" class="pulse" style="animation-delay:0.8s"/><text class="t" x="1398" y="420" font-size="35" fill="#d9ffe8">HTML / CSS</text><circle cx="1374" cy="468" r="8" fill="#39ff7a" class="pulse" style="animation-delay:1.1s"/><text class="t" x="1398" y="480" font-size="35" fill="#d9ffe8">Exam Management Portal</text><circle cx="1374" cy="528" r="8" fill="#39ff7a" class="pulse" style="animation-delay:1.4s"/><text class="t" x="1398" y="540" font-size="35" fill="#d9ffe8">Farmer's Connect</text>
+</g><g>
+<rect x="1330" y="660" width="520" height="360" rx="22" fill="url(#card)" stroke="#39ff7a" stroke-opacity="0.5" stroke-width="3"/>
+<rect x="1330" y="660" width="520" height="6" rx="3" fill="#39ff7a" opacity="0.8"/>
+<text class="m" x="1360" y="712" font-size="22" letter-spacing="5" fill="#6dbb8b">LEARNING LAYER</text>
+<text class="t" x="1360" y="762" font-size="42" font-weight="700" letter-spacing="2" fill="#eafff2" filter="url(#glowsm)">LEARNING NOW</text>
+<circle cx="1374" cy="818" r="8" fill="#39ff7a" class="pulse" style="animation-delay:1.2s"/><text class="t" x="1398" y="830" font-size="35" fill="#d9ffe8">DSA with Python</text><circle cx="1374" cy="878" r="8" fill="#39ff7a" class="pulse" style="animation-delay:1.5s"/><text class="t" x="1398" y="890" font-size="35" fill="#d9ffe8">Machine Learning</text><circle cx="1374" cy="938" r="8" fill="#39ff7a" class="pulse" style="animation-delay:1.8s"/><text class="t" x="1398" y="950" font-size="35" fill="#d9ffe8">BS Data Science (IITM)</text>
+</g>
+<text class="m" x="960.0" y="1036" text-anchor="middle" font-size="26" letter-spacing="7" fill="#6dbb8b">LEARNING  /  BUILDING  /  IMPROVING</text>
+
+</svg>
